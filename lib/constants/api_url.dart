@@ -1,5 +1,5 @@
 class ApiUrl {
-  static const String baseUrl = 'https://sta.padukuhan.net/api';
+  static const String baseUrl = 'YOUR_API_URL';
 
   // Device
   static String registerDevice = '$baseUrl/device/register';
